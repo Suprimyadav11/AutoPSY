@@ -1,6 +1,6 @@
 # AutoPSY
 
-**PASTE - SEARCH - YIELD**
+**PROOF - SOURCE - YOU DECIDE**
 
 AutoPSY is an AI-assisted digital evidence analysis platform built around a **retrieval-first, evidence-grounded pipeline**. Investigators create a case, upload the case's documents (PDF, TXT, CSV, JSON, LOG), and ask questions in natural language across all of them. AutoPSY retrieves the relevant passages and returns an answer **only when the evidence is sufficient**, supported by citations to the original files and verbatim excerpts. When the evidence does not support an answer, AutoPSY **abstains** instead of guessing.
 
