@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+reportlab
+rank_bm25
+httpx
+python-dotenv
+chromadb
+tokenizers==0.20.3
+PyMuPDF
+numpy
+pytest
